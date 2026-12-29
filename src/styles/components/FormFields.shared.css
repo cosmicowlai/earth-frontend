@@ -1,0 +1,32 @@
+:root
+  :is(
+    input:not(
+      [type='checkbox'],
+      [type='radio'],
+      [type='range'],
+      [type='file'],
+      [type='button'],
+      [type='submit'],
+      [type='reset'],
+      [type='color'],
+      [type='hidden']
+    ),
+    textarea
+  ),
+:root
+  :is(
+    input:not(
+      [type='checkbox'],
+      [type='radio'],
+      [type='range'],
+      [type='file'],
+      [type='button'],
+      [type='submit'],
+      [type='reset'],
+      [type='color'],
+      [type='hidden']
+    ),
+    textarea
+  ):focus {
+  background: var(--form-field-background, var(--color-transparent));
+}

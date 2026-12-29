@@ -1,0 +1,142 @@
+.label-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.travel-tag-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.travel-tag-picker button {
+  display: flex;
+  align-items: center;
+  gap: var(--px-6);
+  background: none;
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--px-99);
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--font-control);
+}
+.travel-tag-picker button[aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  border-color: var(--accent-soft);
+}
+.trip-form > label {
+  margin: var(--number-0) var(--number-0) var(--field-gap);
+}
+.trip-form {
+  padding: var(--space-8);
+}
+.trip-form-heading {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: var(--rem-1);
+}
+.trip-form h3 {
+  font-weight: var(--weight-black);
+  font-size: var(--font-heading-sm);
+  margin: var(--rem-0-7) var(--number-0);
+  letter-spacing: var(--em-negative-0-05);
+}
+.trip-form > p:not(.trip-error),
+.trip-form fieldset > p:not(.trip-error) {
+  font-size: var(--font-control);
+  color: var(--muted);
+}
+.trip-form fieldset {
+  min-width: var(--number-0);
+  padding: var(--space-6);
+  border: var(--number-0);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  margin: var(--rem-1-5) var(--number-0);
+}
+.trip-form legend {
+  font-size: var(--font-lead);
+  font-weight: var(--weight-strong);
+  padding-top: var(--rem-1);
+}
+.trip-form-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    var(--number-2),
+    minmax(var(--number-0), var(--fr-1))
+  );
+  gap: var(--field-gap);
+  align-items: start;
+}
+.trip-wide {
+  grid-column: var(--number-1) / var(--number-negative-1);
+}
+.trip-form small {
+  color: var(--muted);
+  font-size: var(--font-micro);
+}
+.photo-uploader {
+  padding: var(--px-22);
+  margin-top: var(--rem-1-5);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+.photo-uploader p,
+.photo-uploader label > span {
+  color: var(--muted);
+  font-size: var(--font-caption);
+}
+.photo-uploader > label {
+  display: block;
+  font-weight: var(--weight-strong);
+}
+.photo-uploader input {
+  width: var(--percent-100);
+  font-size: var(--font-control);
+}
+.photo-uploader input::file-selector-button {
+  border: var(--px-1) solid currentColor;
+}
+.photo-previews {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--rem-0-5);
+  margin-top: var(--rem-1);
+}
+.photo-previews > div {
+  position: relative;
+}
+.photo-previews img {
+  width: var(--px-90);
+  height: var(--px-90);
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+.photo-previews button {
+  position: absolute;
+  top: var(--px-3);
+  right: var(--px-3);
+  width: var(--px-25);
+  height: var(--px-25);
+  background: var(--surface);
+  border: var(--number-0);
+  border-radius: var(--percent-50);
+}
+.trip-form fieldset {
+  background: var(--surface);
+  border: var(--px-1) solid var(--line);
+}
+@media (--mobile) {
+  .trip-form {
+    padding: var(--px-20);
+  }
+  .trip-form h3 {
+    font-size: var(--font-title);
+  }
+  .trip-form fieldset {
+    padding: var(--px-18);
+  }
+  .trip-form-grid {
+    grid-template-columns: var(--fr-1);
+  }
+}

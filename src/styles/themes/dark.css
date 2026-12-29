@@ -1,0 +1,27 @@
+:root[data-theme='dark'] {
+  color-scheme: var(--scheme-dark);
+  --page: var(--color-page-dark);
+  --surface: var(--color-surface-dark);
+  --raised: var(--color-raised-dark);
+  --text: var(--color-text-dark);
+  --muted: var(--color-muted-dark);
+  --line: var(--color-line-dark);
+  --accent: var(--color-primary, var(--color-brand-primary));
+  --accent-hover: var(--custom-accent-hover, var(--color-accent-hover));
+  --accent-ink: var(--color-accent-ink-dark);
+  --success-bg: var(--color-success-bg-dark);
+  --success-text: var(--color-success-text-dark);
+  --error-bg: var(--color-error-bg-dark);
+  --error-text: var(--color-error-text-dark);
+  --header-bg: var(--color-secondary, var(--color-charcoal));
+  --accent-soft: var(--custom-accent-soft, var(--color-accent-soft-dark));
+  --panel: var(--surface);
+  --panel-text: var(--text);
+  --panel-muted: var(--muted);
+  --panel-line: var(--line);
+  --shadow-popover: var(--number-0) var(--px-8) var(--px-32)
+    var(--effect-rgb-0-0-0-30);
+  --shadow-dialog: var(--number-0) var(--px-24) var(--px-80)
+    var(--effect-rgb-0-0-0-45);
+  --header-ink: var(--custom-on-secondary, var(--color-white));
+}

@@ -1,0 +1,94 @@
+.page-back-navigation {
+  display: flex;
+  align-items: center;
+  min-height: var(--px-20);
+  margin: var(--number-0) var(--number-0) var(--space-4);
+}
+
+.text-button.mobile-back-button {
+  display: none;
+}
+
+@media (--mobile) {
+  .page-back-navigation,
+  .settings-page > .settings-back,
+  .quickies-list-back,
+  .discover-list-back {
+    display: none;
+  }
+
+  .text-button.mobile-back-button {
+    display: inline-flex;
+    flex: none;
+    justify-content: center;
+    align-items: center;
+    width: var(--px-44);
+    height: var(--px-44);
+    border-radius: var(--percent-50);
+    color: inherit;
+  }
+}
+
+.overflow-menu {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.overflow-menu summary {
+  display: grid;
+  place-items: center;
+  width: var(--px-40);
+  height: var(--px-40);
+  border-radius: 50%;
+  list-style: none;
+  cursor: pointer;
+}
+
+.overflow-menu summary .icon {
+  --icon-stroke-width: 3.5;
+}
+
+.overflow-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.overflow-menu > .overflow-menu-panel {
+  position: absolute;
+  inset-inline-end: 0;
+}
+
+.overflow-menu-panel {
+  display: grid;
+  min-width: max-content;
+  padding: var(--space-1);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--page);
+}
+
+.overflow-menu-panel > button {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text);
+  text-align: start;
+}
+
+.overflow-menu-panel button:is(:hover, :focus-visible) {
+  background: var(--header-bg);
+  color: var(--header-ink);
+}
+
+.overflow-menu[open] > summary {
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}
+
+.conversation-actions > summary:is(:hover, :focus-visible),
+.conversation-actions[open] > summary {
+  background: var(--menu-active-bg);
+}

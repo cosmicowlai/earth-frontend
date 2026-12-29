@@ -1,0 +1,233 @@
+:root {
+  --weight-regular: var(--type-weight-regular);
+  --weight-medium: var(--type-weight-medium);
+  --weight-semibold: var(--type-weight-semibold);
+  --weight-strong: var(--type-weight-strong);
+  --weight-bold: var(--type-weight-bold);
+  --weight-heading: var(--type-weight-heading);
+  --weight-heavy: var(--type-weight-heavy);
+  --weight-extra-heavy: var(--type-weight-extra-heavy);
+  --weight-black: var(--type-weight-black);
+
+  --select-indicator: var(--effect-select-chevron);
+  --menu-active-bg: color-mix(
+    in srgb,
+    var(--custom-on-secondary, var(--text)) 12%,
+    var(--header-bg)
+  );
+  --tag-selected-bg: var(--color-black);
+  --tag-selected-text: var(--color-white);
+  --tag-hover-bg: var(--header-bg);
+  --card-tag-bg: var(--color-white);
+  --card-tag-text: var(--color-black);
+  --avatar-saturation: var(--percent-65);
+  --avatar-lightness: var(--percent-82);
+  --avatar-ink-saturation: var(--percent-65);
+  --avatar-ink-lightness: var(--percent-18);
+  --font-family: var(--type-dm-sans);
+  --font-base: var(--type-font-base);
+  --font-micro: var(--type-font-micro);
+  --font-small: var(--type-font-small);
+  --font-medium: var(--type-font-medium);
+  --font-large: var(--type-font-large);
+  --font-lead: var(--type-font-lead);
+  --font-subtitle: var(--type-font-subtitle);
+  --font-title-sm: var(--type-font-title-sm);
+  --font-title: var(--type-font-title);
+  --font-heading-sm: var(--type-font-heading-sm);
+  --font-heading: var(--type-font-heading);
+  --font-heading-lg: var(--type-font-heading-lg);
+  --font-display-sm: var(--type-font-display-sm);
+  --font-display: var(--type-font-display);
+  --font-display-lg: var(--type-font-display-lg);
+  --font-hero: var(--type-font-hero);
+  --font-section-display: var(--type-font-section-display);
+  --font-page-title: var(--type-font-page-title);
+  --font-trip-title: var(--type-font-trip-title);
+  --font-card-responsive: var(--type-font-card-responsive);
+  --font-booking-title: var(--type-font-booking-title);
+  --font-price: var(--type-font-price);
+  --font-profile-title: var(--type-font-profile-title);
+  --font-profile-compact: var(--type-font-profile-compact);
+  --font-profile-mobile: var(--type-font-profile-mobile);
+  --font-profile-small: var(--type-font-profile-small);
+  --font-profile-overlay: var(--type-font-profile-overlay);
+  --font-page-mobile: var(--type-font-page-mobile);
+  --shadow-ink: var(--color-shadow-ink);
+  --gallery-label-bg: var(--color-gallery-label-bg);
+  --gallery-label-text: var(--color-gallery-label-text);
+  --cover-fade-start: var(--color-cover-fade-start);
+  --cover-fade-middle: var(--color-cover-fade-middle);
+  --cover-fade-end: var(--color-cover-fade-end);
+  --cover-muted: var(--color-cover-muted);
+  --cover-text: var(--color-cover-text);
+  --cover-avatar-border: var(--color-cover-avatar-border);
+  --cover-kicker: var(--color-cover-kicker);
+  --cover-secondary: var(--color-cover-secondary);
+  --cover-rating: var(--color-cover-rating);
+  --secondary-alt: var(--color-secondary-alt);
+  --secondary-alt-ink: var(--color-text-light);
+  --tertiary: var(--color-tertiary, var(--color-brand-tertiary));
+  --detail-field-bg: var(--color-white);
+  font-family: var(--font-family);
+  font-size: var(--font-base);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --on-accent: var(--color-white);
+  --custom-accent-hover: color-mix(
+    in srgb,
+    var(--color-primary) var(--percent-90),
+    var(--color-black)
+  );
+  --custom-accent-soft: color-mix(
+    in srgb,
+    var(--color-primary) var(--percent-18),
+    var(--page)
+  );
+  background: var(--page);
+  color: var(--text);
+  --content-wide: var(--px-1760);
+  --discovery-content-width: var(--px-1600);
+  --discovery-margin-scale: var(--number-1-5);
+  --discovery-page-gutter: var(--px-16);
+  --discovery-columns: var(--number-1);
+  --discovery-card-gap: var(--space-4);
+  --card-info-line-height: var(--px-24);
+  --card-info-gap: var(--px-1);
+  --content-detail: var(--px-1120);
+  --page-gutter: var(--px-80);
+  --space-1: var(--px-4);
+  --space-2: var(--px-8);
+  --space-3: var(--px-12);
+  --space-4: var(--px-16);
+  --space-6: var(--px-24);
+  --space-8: var(--px-32);
+  --field-label-gap: var(--space-2);
+  --field-gap: var(--space-4);
+  --duration-section: var(--ms-240);
+  --scrollbar-size: var(--px-6);
+  --scrollbar-thumb: color-mix(
+    in srgb,
+    var(--muted) var(--percent-45),
+    var(--color-transparent)
+  );
+  --font-body: var(--type-font-body);
+  --font-control: var(--type-font-control);
+  --font-caption: var(--type-font-caption);
+  --font-section: var(--type-font-section);
+  --radius-xs: var(--px-4);
+  --radius-sm: var(--px-8);
+  --radius-md: var(--px-12);
+  --radius-lg: var(--px-16);
+  --radius-xl: var(--px-24);
+  --control-height: var(--px-44);
+  --control-padding: var(--px-12);
+  --panel-padding: var(--px-24);
+  --field-bg: color-mix(in srgb, var(--surface) var(--percent-65), var(--page));
+  --backdrop: var(--effect-rgb-15-12-10-60);
+  --focus-ring: var(--color-black);
+  --popover-bg: var(--color-white);
+  --popover-text: var(--color-charcoal);
+  --popover-muted: var(--color-popover-muted);
+  --popover-line: var(--color-popover-border);
+  --message-composer-bg: var(--color-white);
+  --message-composer-text: var(--color-black);
+  --request-status-bg: var(--color-request-neutral);
+  --request-status-text: var(--color-request-neutral-ink);
+  --request-accepted-bg: var(--color-request-green);
+  --request-accepted-text: var(--color-request-green-ink);
+  --request-pending-bg: var(--color-request-yellow);
+  --request-pending-text: var(--color-request-yellow-ink);
+  --request-declined-bg: var(--color-request-red);
+  --request-declined-text: var(--color-request-red-ink);
+  --popover-viewport-inset: var(--px-12);
+  --popover-anchor-gap: var(--px-6);
+  --popover-min-height: var(--px-80);
+  --select-menu-min-width: var(--px-160);
+  --select-menu-max-height: var(--px-300);
+  --select-menu-preferred-height: var(--px-200);
+  --city-menu-max-height: var(--px-260);
+  --city-menu-preferred-height: var(--px-180);
+  --date-popover-width: var(--px-360);
+  --time-popover-width: var(--px-320);
+  --inbox-bottom-gap: var(--space-4);
+  --icon-stroke-width: var(--number-1-7);
+  --search-icon-stroke-width: var(--number-1-6);
+  --theme-icon-stroke-width: var(--number-1-5);
+  --search-docking-offset: var(--px-20);
+  --social-login-margin: var(--rem-1);
+}
+.quickie-category-1 {
+  --quickie-tint: var(--color-quickie-tint-1);
+}
+
+.quickie-category-2 {
+  --quickie-tint: var(--color-quickie-tint-2);
+}
+
+.quickie-category-3 {
+  --quickie-tint: var(--color-quickie-tint-3);
+}
+
+.quickie-category-4 {
+  --quickie-tint: var(--color-quickie-tint-4);
+}
+
+.quickie-category-5 {
+  --quickie-tint: var(--color-quickie-tint-5);
+}
+
+.quickie-category-6 {
+  --quickie-tint: var(--color-quickie-tint-6);
+}
+@media (--max-width-1127) {
+  :root {
+    --page-gutter: var(--px-40);
+  }
+}
+
+@media (--mobile) {
+  :root {
+    --page-gutter: var(--px-24);
+  }
+}
+
+@media (--max-width-374) {
+  :root {
+    --page-gutter: var(--px-16);
+  }
+}
+
+@media (--mobile) {
+  :root {
+    --panel-padding: var(--px-16);
+  }
+}
+@media (--desktop) {
+  :root {
+    --discovery-columns: var(--number-2);
+    --discovery-page-gutter: var(--px-24);
+  }
+}
+@media (--min-width-768) {
+  :root {
+    --discovery-columns: var(--number-3);
+  }
+}
+@media (--min-width-1024) {
+  :root {
+    --discovery-columns: var(--number-4);
+  }
+}
+@media (--min-width-1280) {
+  :root {
+    --discovery-columns: var(--number-5);
+    --discovery-page-gutter: var(--px-32);
+  }
+}
+@media (--min-width-1440) {
+  :root {
+    --discovery-columns: var(--number-7);
+  }
+}

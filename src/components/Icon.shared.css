@@ -1,0 +1,18 @@
+.trip-section-toggle > .icon {
+  transition: transform var(--duration-section) ease;
+}
+
+.trip-optional-section.is-open .trip-section-toggle > .icon {
+  transform: rotate(var(--deg-180));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trip-section-content,
+  .trip-section-toggle > .icon {
+    transition: none;
+  }
+}
+
+.uniform-select-control > .icon {
+  flex-shrink: var(--number-0);
+}

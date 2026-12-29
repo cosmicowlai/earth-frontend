@@ -1,0 +1,57 @@
+.account-menu-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: var(--px-40);
+  height: var(--px-40);
+  flex-shrink: var(--number-0);
+  border: var(--number-0);
+  border-radius: var(--percent-50);
+  background: var(--color-transparent);
+}
+
+.account-menu[open] > summary .account-menu-toggle {
+  background: var(--menu-active-bg);
+}
+
+@media (hover: hover) {
+  .account-menu > summary:hover .account-menu-toggle {
+    background: var(--menu-active-bg);
+  }
+}
+
+.account-menu-panel > button {
+  min-height: var(--px-48);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-body);
+  line-height: var(--number-1-5);
+}
+
+@media (--mobile) {
+  .site-header-frame .account-menu .account-menu-panel {
+    right: calc(-1 * max(var(--page-gutter), var(--px-16)));
+    width: var(--px-180);
+    padding: var(--space-1);
+  }
+
+  .account-menu .account-menu-panel > button {
+    grid-template-columns: var(--px-24) minmax(0, 1fr);
+    gap: var(--space-2);
+    padding-inline: var(--space-2);
+  }
+
+  .account-menu-panel > .account-menu-publish {
+    white-space: nowrap;
+  }
+
+  .account-menu-avatar {
+    width: var(--px-24);
+    height: var(--px-24);
+  }
+}
+.app-shell:has(.quickie-detail) .home-search-anchor,
+.app-shell:has(.quickie-detail) .header-search,
+.app-shell:has(.quickie-detail) .mobile-header-location,
+.app-shell:has(.quickie-detail) .account-menu-panel > .account-menu-publish {
+  display: none;
+}

@@ -1,0 +1,9 @@
+.trip-error {
+  color: var(--error-text);
+  font-size: var(--font-control);
+}
+
+.form-field-error {
+  display: block;
+  font-weight: var(--weight-regular);
+}

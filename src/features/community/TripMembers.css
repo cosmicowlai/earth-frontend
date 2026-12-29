@@ -1,0 +1,204 @@
+.traveler-count {
+  padding: var(--number-0);
+  border: var(--number-0);
+  background: var(--color-transparent);
+  color: inherit;
+  text-align: left;
+  font: inherit;
+  font-size: var(--font-section);
+  line-height: var(--number-1-1);
+  font-weight: var(--weight-extra-heavy);
+  letter-spacing: var(--em-negative-0-03);
+  cursor: pointer;
+  border-radius: var(--radius-xs);
+}
+.traveler-count:hover,
+.traveler-count:focus-visible {
+  color: var(--accent-ink);
+}
+.travelers-dialog {
+  width: min(var(--px-520), calc(var(--percent-100) - var(--px-32)));
+  max-height: min(var(--px-720), var(--dvh-88));
+  padding: var(--space-6);
+  background: var(--page);
+  color: var(--text);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.travelers-dialog::backdrop {
+  background: var(--backdrop);
+  backdrop-filter: blur(var(--px-6));
+}
+.travelers-dialog-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.travelers-dialog-header h2 {
+  font-size: var(--font-heading-sm);
+  line-height: var(--number-1-1);
+  font-weight: var(--weight-black);
+  letter-spacing: var(--em-negative-0-05);
+  margin: var(--number-0) var(--number-0) var(--space-2);
+}
+.travelers-dialog-header p {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: var(--number-0);
+  color: var(--muted);
+  font-size: var(--font-body);
+}
+.travelers-dialog-close {
+  width: var(--px-34);
+  height: var(--px-34);
+  flex-shrink: var(--number-0);
+  padding: var(--number-0);
+  border: var(--number-0);
+  background: var(--raised);
+  border-radius: var(--percent-50);
+  font-size: var(--font-title-sm);
+  line-height: var(--number-1);
+}
+.travelers-dialog .joined-travelers {
+  margin: var(--px-20) var(--number-0) var(--number-0);
+}
+.travelers-dialog .unlinked-travelers {
+  font-size: var(--font-caption);
+  color: var(--muted);
+  line-height: var(--number-1-4);
+  margin: var(--space-4) var(--number-0) var(--number-0);
+}
+html:has(.travelers-dialog[open]) {
+  overflow: hidden;
+}
+@media (--mobile) {
+  .traveler-count {
+    font-size: var(--font-lead);
+  }
+  .travelers-dialog {
+    padding: var(--px-20);
+  }
+}
+.joined-travelers {
+  margin: var(--space-6) var(--number-0);
+}
+.joined-travelers h3 {
+  margin: var(--number-0) var(--number-0) var(--space-3);
+  font-size: var(--font-lead);
+  font-weight: var(--weight-heavy);
+}
+.joined-travelers-list {
+  display: grid;
+  gap: var(--px-10);
+}
+.joined-traveler-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: var(--percent-100);
+  padding: var(--px-14);
+  border: var(--px-1) solid var(--line);
+  background: var(--color-transparent);
+  border-radius: var(--radius-md);
+  text-align: left;
+}
+.joined-traveler-card:hover,
+.joined-traveler-card:focus-visible {
+  background: var(--surface);
+}
+.joined-traveler-copy {
+  display: flex;
+  flex: var(--number-1);
+  flex-direction: column;
+  gap: var(--px-3);
+  min-width: var(--number-0);
+}
+.joined-traveler-copy strong {
+  font-size: var(--font-medium);
+  font-weight: var(--weight-heading);
+  overflow-wrap: anywhere;
+}
+.joined-traveler-copy small {
+  font-size: var(--font-caption);
+  color: var(--muted);
+}
+.member-profile-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--px-6);
+  font-size: var(--font-caption);
+  color: var(--accent-ink);
+  white-space: nowrap;
+}
+.group-tab .unlinked-travelers {
+  font-size: var(--font-caption);
+  line-height: var(--number-1-4);
+}
+@media (--max-width-370) {
+  .member-profile-link {
+    font-size: var(--number-0);
+    gap: var(--number-0);
+  }
+}
+
+.plan-request-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.plan-request-row > .joined-traveler-card {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  overflow-wrap: anywhere;
+}
+
+.plan-request-actions {
+  flex: none;
+  flex-wrap: nowrap;
+  margin-inline-end: var(--space-3);
+}
+
+.plan-request-actions > button {
+  min-height: var(--px-36);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--px-999);
+  font-size: var(--font-caption);
+}
+
+@media (--max-width-370) {
+  .plan-request-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .plan-request-actions {
+    align-self: flex-end;
+    margin-block-end: var(--space-3);
+  }
+}
+
+.plan-request-row > .plan-remove-traveler {
+  border: var(--px-1) solid currentColor;
+  display: inline-grid;
+  place-items: center;
+  margin-inline-end: var(--space-3);
+}
+
+.plan-request-row:has(> .plan-remove-traveler) > .joined-traveler-card {
+  padding-inline-end: 0;
+}
+
+@media (--max-width-370) {
+  .plan-request-row:has(.plan-remove-traveler) {
+    flex-direction: row;
+    align-items: center;
+  }
+}

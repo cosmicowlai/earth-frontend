@@ -1,0 +1,183 @@
+.profile-collection-dialog {
+  width: min(var(--px-720), calc(var(--vw-100) - var(--px-32)));
+  max-height: calc(var(--dvh-100) - var(--px-40));
+  padding: var(--number-0);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--surface);
+  color: var(--text);
+  overflow: hidden;
+}
+.profile-collection-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+.profile-collection-dialog::backdrop {
+  background: var(--backdrop);
+}
+.profile-collection-dialog header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  border-bottom: var(--px-1) solid var(--line);
+}
+.profile-collection-dialog h2 {
+  font-size: var(--font-subtitle);
+  margin: var(--number-0) var(--number-0) var(--px-5);
+}
+.profile-collection-dialog small {
+  color: var(--muted);
+}
+.collection-close {
+  width: var(--px-36);
+  height: var(--px-36);
+  flex-shrink: var(--number-0);
+  border: var(--px-1) solid var(--line);
+  background: var(--color-transparent);
+  color: inherit;
+  border-radius: var(--percent-50);
+  font-size: var(--font-section);
+}
+.profile-collection-window {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  max-height: var(--dvh-65);
+  padding: var(--number-0) var(--space-6);
+  scrollbar-width: thin;
+}
+.profile-collection-list {
+  display: flex;
+  flex-direction: column;
+}
+.profile-collection-list > article,
+.collection-trip {
+  padding: var(--space-6) var(--number-0);
+  border: var(--number-0);
+  border-bottom: var(--px-1) solid var(--line);
+  background: var(--color-transparent);
+}
+@media (hover: hover) and (pointer: fine) {
+  .profile-collection-list > article:hover,
+  .collection-trip:hover {
+    background: var(--header-bg);
+  }
+}
+.collection-review-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+.collection-trip-caption {
+  font-size: var(--font-caption);
+}
+.collection-trip {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  text-align: left;
+  width: var(--percent-100);
+  color: inherit;
+}
+.collection-trip img {
+  width: var(--px-100);
+  height: var(--px-80);
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+}
+.collection-trip > span {
+  flex: var(--number-1);
+  min-width: var(--number-0);
+}
+.collection-trip strong,
+.collection-trip small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.collection-trip small {
+  margin-top: var(--space-2);
+}
+.collection-sentinel {
+  padding-block: var(--px-20);
+  text-align: center;
+}
+.profile-collection-dialog footer {
+  padding: var(--space-4) var(--space-6);
+  border-top: var(--px-1) solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: var(--font-control);
+}
+.profile-collection-dialog footer > div {
+  display: flex;
+  gap: var(--space-2);
+}
+.profile-collection-dialog footer button,
+.collection-sentinel button {
+  border: var(--px-1) solid var(--line);
+  background: var(--color-transparent);
+  color: inherit;
+  border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-3);
+}
+.profile-collection-dialog button:disabled {
+  opacity: var(--number-0-4);
+}
+@media (--mobile) {
+  .collection-trip img {
+    width: var(--px-76);
+    height: var(--px-70);
+  }
+  .profile-collection-dialog header {
+    padding: var(--px-20);
+  }
+  .profile-collection-window {
+    padding-inline: var(--px-20);
+  }
+}
+.profile-collection-list {
+  gap: var(--space-2);
+  padding-block: var(--space-3);
+}
+.profile-collection-list > article,
+.profile-collection-list > .collection-trip {
+  padding: var(--px-20) var(--space-4);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-md);
+  transition: background-color var(--s-0-18) ease;
+}
+.profile-collection-list > article:has(:focus-visible),
+.profile-collection-list > .collection-trip:focus-visible {
+  background: var(--header-bg);
+}
+.review-dialog,
+.profile-collection-dialog,
+.review-dialog .review-full-text,
+.profile-collection-dialog .profile-collection-window {
+  background: var(--page);
+}
+@media (hover: none), (pointer: coarse) {
+  .profile-page .profile-card-window > article,
+  .profile-page .completed-trip-list > button,
+  .profile-page .review-card-open,
+  .profile-collection-list > article,
+  .profile-collection-list > .collection-trip {
+    transition: none;
+  }
+  .profile-page
+    .profile-card-window
+    > article:hover:not(:has(:focus-visible)):not(.is-touch-pressed),
+  .profile-page
+    .completed-trip-list
+    > button:hover:not(:focus-visible):not(.is-touch-pressed),
+  .profile-collection-list
+    > article:hover:not(:has(:focus-visible)):not(.is-touch-pressed),
+  .profile-collection-list > .collection-trip:hover:not(:focus-visible) {
+    background: var(--color-transparent);
+  }
+}

@@ -1,0 +1,43 @@
+dialog :is(h2, .travelers-dialog-header h2) {
+  font-size: var(--font-section);
+  line-height: var(--number-1-25);
+  font-weight: var(--weight-heading);
+  letter-spacing: var(--em-negative-0-035);
+}
+
+.travelers-dialog
+  .joined-traveler-card:not(.plan-request-row > *):is(
+    :hover,
+    :focus-visible,
+    :active
+  ),
+.travelers-dialog .plan-request-row:is(:hover, :has(:focus-visible)) {
+  border-color: var(--header-bg);
+  background: var(--header-bg);
+  color: var(--header-ink);
+}
+
+.travelers-dialog
+  .plan-request-row:is(:hover, :has(:focus-visible))
+  > .joined-traveler-card {
+  background: transparent;
+  color: inherit;
+}
+
+.travelers-dialog
+  .joined-traveler-card:is(:hover, :focus-visible, :active)
+  :is(small, .member-profile-link),
+.travelers-dialog .plan-request-row:is(:hover, :has(:focus-visible)) small {
+  color: inherit;
+}
+
+.travelers-dialog
+  .travelers-dialog-close:not(:disabled):is(:hover, :focus-visible, :active) {
+  background: var(--header-bg);
+  color: var(--header-ink);
+}
+
+.travelers-dialog
+  .plan-remove-traveler:not(:disabled):is(:hover, :focus-visible, :active) {
+  background: var(--menu-active-bg);
+}

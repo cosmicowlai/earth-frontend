@@ -1,0 +1,40 @@
+.plans-section.discovery-groups {
+  align-content: start;
+  row-gap: var(--space-4);
+}
+
+.together-header h2 {
+  font-size: var(--font-display-sm);
+  line-height: var(--number-1-02);
+  font-weight: var(--weight-black);
+  letter-spacing: var(--em-negative-0-06);
+  margin: var(--space-2) var(--number-0);
+}
+.together-header p {
+  margin: 0;
+}
+.plan-switch {
+  display: flex;
+  gap: var(--px-10);
+}
+.plan-switch button {
+  border: var(--px-1) solid var(--line);
+  background: none;
+  padding: var(--px-9) var(--px-14);
+  border-radius: var(--px-99);
+  font-size: var(--font-body);
+}
+.plan-switch button[aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  border-color: var(--accent-soft);
+}
+@media (--mobile) {
+  .together-header {
+    margin-block-end: var(--space-4);
+  }
+
+  .together-header h2 {
+    font-size: var(--font-heading);
+  }
+}

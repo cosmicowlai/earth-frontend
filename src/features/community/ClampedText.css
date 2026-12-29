@@ -1,0 +1,26 @@
+.review-more {
+  background: var(--color-transparent);
+  border: var(--number-0);
+  color: var(--text);
+  padding: var(--px-10) var(--number-0) var(--number-0);
+  font-weight: var(--weight-bold);
+  text-decoration: underline;
+  text-underline-offset: var(--px-3);
+}
+.clamped-copy {
+  font-size: var(--font-body);
+  color: var(--muted);
+  line-height: var(--number-1-6);
+  width: var(--percent-100);
+}
+.clamped-text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: var(--clamp-lines);
+  overflow: hidden;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.clamped-text.expanded {
+  display: block;
+}

@@ -1,0 +1,28 @@
+.social-login {
+  margin-block: var(--social-login-margin);
+}
+.social-login-buttons {
+  display: flex;
+  justify-content: center;
+  gap: var(--rem-0-75);
+}
+.social-login-buttons button {
+  display: grid;
+  place-items: center;
+  width: var(--px-44);
+  height: var(--px-44);
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  background: transparent;
+}
+.social-login-buttons button:enabled:is(:hover, :focus-visible) {
+  border-color: currentColor;
+}
+.social-login-buttons button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.social-login-buttons button[aria-busy='true'] {
+  cursor: progress;
+}

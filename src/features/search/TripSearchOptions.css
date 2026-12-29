@@ -1,0 +1,38 @@
+.optional-search-fields {
+  display: grid;
+  grid-template-columns: repeat(
+    var(--number-3),
+    minmax(var(--number-0), var(--fr-1))
+  );
+  gap: var(--space-3);
+  margin: var(--px-14) var(--number-0) var(--number-0);
+}
+.optional-search-fields label {
+  min-width: var(--number-0);
+  font-size: var(--font-caption);
+}
+.optional-search-fields label > span {
+  display: none;
+}
+.optional-search-fields input,
+.optional-search-fields select {
+  width: var(--percent-100);
+  padding: var(--px-10);
+  background: var(--surface);
+  color: var(--text);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-sm);
+  margin-top: var(--px-6);
+  font-size: var(--font-control);
+}
+@media (--mobile) {
+  .optional-search-fields {
+    grid-template-columns: repeat(
+      var(--number-2),
+      minmax(var(--number-0), var(--fr-1))
+    );
+  }
+  .optional-search-fields label:last-child {
+    grid-column: var(--number-1) / var(--number-negative-1);
+  }
+}

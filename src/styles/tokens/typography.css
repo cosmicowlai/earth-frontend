@@ -1,0 +1,54 @@
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+:root {
+  --type-dm-sans: 'DM Sans', sans-serif;
+  --type-system: system-ui, sans-serif;
+  --type-serif: Georgia, serif;
+  --type-mono: ui-monospace, monospace;
+  --type-font-base: 16px;
+  --type-font-body: 0.875rem;
+  --type-font-booking-title: clamp(43px, 4.1vw, 60px);
+  --type-font-caption: 0.75rem;
+  --type-font-card-responsive: clamp(17px, 1.65vw, 23px);
+  --type-font-control: 0.8125rem;
+  --type-font-display: 3rem;
+  --type-font-display-lg: 3.5rem;
+  --type-font-display-sm: 2.75rem;
+  --type-font-heading: 2.25rem;
+  --type-font-heading-lg: 2.5rem;
+  --type-font-heading-sm: 2rem;
+  --type-font-hero: clamp(3rem, 6vw, 6rem);
+  --type-font-large: 1rem;
+  --type-font-lead: 1.125rem;
+  --type-font-medium: 0.9375rem;
+  --type-font-micro: 0.625rem;
+  --type-font-page-mobile: clamp(32px, 3.3vw, 48px);
+  --type-font-page-title: clamp(48px, 5vw, 70px);
+  --type-font-price: clamp(52px, 6vw, 78px);
+  --type-font-profile-compact: clamp(46px, 5.8vw, 68px);
+  --type-font-profile-mobile: clamp(40px, 12vw, 56px);
+  --type-font-profile-overlay: clamp(32px, 3.2vw, 50px);
+  --type-font-profile-small: clamp(38px, 10.5vw, 56px);
+  --type-font-profile-title: clamp(3rem, 5vw, 4.5rem);
+  --type-font-section: 1.375rem;
+  --type-font-section-display: clamp(2rem, 3.1vw, 3.25rem);
+  --type-font-small: 0.6875rem;
+  --type-font-subtitle: 1.25rem;
+  --type-font-title: 1.75rem;
+  --type-font-title-sm: 1.5rem;
+  --type-font-trip-title: clamp(44px, 5vw, 76px);
+  --type-weight-black: 900;
+  --type-weight-bold: 700;
+  --type-weight-extra-heavy: 850;
+  --type-weight-heading: 750;
+  --type-weight-heavy: 800;
+  --type-weight-medium: 500;
+  --type-weight-regular: 400;
+  --type-weight-semibold: 600;
+  --type-weight-strong: 650;
+}

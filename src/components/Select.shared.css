@@ -1,0 +1,107 @@
+.uniform-select {
+  display: inline-flex;
+  min-width: var(--number-0);
+  width: var(--percent-100);
+}
+
+.uniform-select > .uniform-select-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  width: var(--percent-100);
+  min-width: var(--number-0);
+  min-height: var(--control-height);
+  padding: var(--px-10) var(--space-3);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--color-transparent);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+}
+
+.uniform-select-control > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.uniform-select-control:disabled {
+  opacity: var(--number-0-5);
+  cursor: not-allowed;
+}
+
+.theme-picker .uniform-select {
+  flex: var(--number-1);
+}
+
+.theme-picker .uniform-select-control {
+  min-height: var(--px-32);
+  padding: var(--space-1) var(--space-2);
+  border: var(--number-0);
+  background: var(--color-transparent);
+}
+
+.uniform-select-menu {
+  position: fixed;
+  inset: auto;
+  margin: var(--number-0);
+  padding: var(--px-6);
+  border: var(--px-1) solid var(--line);
+  box-shadow: var(--shadow-popover);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  font: inherit;
+}
+
+.uniform-select-menu [role='option'] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: var(--px-40);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.uniform-select-menu [aria-disabled='true'] {
+  opacity: var(--number-0-5);
+  cursor: not-allowed;
+}
+
+.theme-picker .uniform-select-control {
+  min-height: var(--px-40);
+  padding: var(--space-2) var(--number-0);
+  font-size: var(--font-body);
+  line-height: var(--number-1-5);
+}
+
+.settings-page .settings-row .uniform-select-control {
+  min-height: var(--px-34);
+  padding: var(--px-6) var(--px-10);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--page);
+  transition:
+    background-color var(--ms-150) ease,
+    border-color var(--ms-150) ease;
+}
+
+@media (hover: hover) {
+  .settings-page .settings-row .uniform-select-control:not(:disabled):hover {
+    background: var(--tag-hover-bg);
+    border-color: var(--muted);
+  }
+}
+
+.settings-page .settings-row .uniform-select-control[aria-expanded='true'] {
+  background: var(--tag-hover-bg);
+  border-color: var(--muted);
+}
+
+.settings-page .settings-row .uniform-select-control:focus-visible {
+  outline: var(--px-2) solid var(--focus-ring);
+  outline-offset: var(--px-2);
+}

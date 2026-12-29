@@ -1,0 +1,18 @@
+dialog.composer-dialog {
+  overflow: hidden;
+}
+
+@media (--mobile) {
+  dialog.composer-dialog {
+    border-radius: var(--radius-xl) var(--radius-xl) var(--number-0)
+      var(--number-0);
+  }
+
+  dialog.publish-dialog {
+    --publish-dialog-inset: var(--space-8);
+    width: calc(var(--percent-100) - var(--publish-dialog-inset));
+    max-height: calc(var(--dvh-100) - var(--publish-dialog-inset));
+    margin: auto;
+    border-radius: var(--radius-xl);
+  }
+}

@@ -1,0 +1,47 @@
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--px-40);
+  height: var(--px-40);
+  flex-shrink: var(--number-0);
+  overflow: hidden;
+  border-radius: var(--percent-50);
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-size: var(--font-large);
+  font-weight: var(--weight-semibold);
+}
+.avatar img {
+  width: var(--percent-100);
+  height: var(--percent-100);
+  object-fit: cover;
+}
+
+.avatar > .wordmark {
+  font-size: var(--font-body);
+}
+
+.presence-avatar {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+}
+
+.presence-dot {
+  position: absolute;
+  inset-inline-end: var(--presence-dot-inset, 0px);
+  inset-block-end: var(--presence-dot-inset, 0px);
+  width: var(--presence-dot-size, var(--px-12));
+  height: var(--presence-dot-size, var(--px-12));
+  border: var(--px-2) solid var(--page);
+  border-radius: 50%;
+}
+
+.presence-dot.is-online {
+  background: var(--color-presence-online);
+}
+
+.presence-dot.is-yesterday {
+  background: var(--color-presence-yesterday);
+}

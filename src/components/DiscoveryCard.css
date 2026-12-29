@@ -1,0 +1,200 @@
+.publisher-name {
+  display: block;
+  padding: var(--number-0);
+  background: none;
+  border: var(--number-0);
+  color: inherit;
+  text-align: left;
+  font-weight: var(--weight-medium);
+  font-size: inherit;
+}
+.publisher-name:hover {
+  color: var(--accent-ink);
+}
+.trip-card {
+  min-width: var(--number-0);
+  overflow: hidden;
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--page);
+}
+.trip-cover {
+  position: relative;
+  display: block;
+  width: var(--percent-100);
+  aspect-ratio: var(--number-2-1);
+  padding: var(--number-0);
+  border: var(--number-0);
+  background: var(--secondary-alt);
+  overflow: hidden;
+}
+.trip-cover img {
+  display: block;
+  width: var(--percent-100);
+  height: var(--percent-100);
+  object-fit: cover;
+}
+.trip-cover-placeholder {
+  height: var(--percent-100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  color: var(--muted);
+}
+.trip-location-badge {
+  position: absolute;
+  top: var(--px-10);
+  left: var(--px-10);
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--px-5) var(--px-9);
+  border-radius: var(--px-99);
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-size: var(--font-caption);
+  font-weight: var(--weight-heavy);
+  max-width: calc(var(--percent-100) - var(--px-20));
+}
+.trip-card-summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--px-6) var(--space-2);
+  padding: var(--px-10) var(--space-3);
+}
+.card-host-avatar {
+  width: var(--px-34);
+  height: var(--px-34);
+  padding: var(--number-0);
+  border: var(--number-0);
+}
+.trip-card-copy {
+  min-width: var(--number-0);
+  flex: var(--number-1);
+}
+.trip-title-button {
+  display: block;
+  padding: var(--number-0);
+  border: var(--number-0);
+  background: none;
+  text-align: left;
+  max-width: var(--percent-100);
+}
+.trip-title-button h3 {
+  font-size: var(--font-large);
+  font-weight: var(--weight-black);
+  line-height: var(--number-1-15);
+  letter-spacing: var(--em-negative-0-035);
+  margin: var(--number-0);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.trip-card-copy .publisher-name {
+  font-size: var(--font-control);
+  font-weight: var(--weight-regular);
+  line-height: var(--number-1-35);
+  margin-top: var(--px-2);
+}
+.card-dates {
+  flex-basis: var(--percent-100);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--px-5) var(--number-0) var(--px-2) var(--px-42);
+  font-size: var(--font-caption);
+  line-height: var(--number-1-25);
+  min-width: var(--number-0);
+}
+.card-dates span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+@media (--mobile) {
+  .trip-card {
+    border-radius: var(--radius-md);
+  }
+  .trip-card-summary {
+    padding: var(--px-10) var(--space-3);
+    gap: var(--px-5) var(--space-2);
+  }
+  .trip-title-button h3 {
+    font-size: var(--font-medium);
+  }
+  .trip-card-copy .publisher-name {
+    font-size: var(--font-caption);
+  }
+  .trip-cover {
+    aspect-ratio: var(--number-2-12);
+  }
+  .card-dates {
+    font-size: var(--font-small);
+    padding-top: var(--px-5);
+  }
+  .trip-location-badge {
+    font-size: var(--font-caption);
+  }
+}
+@media (--max-width-340) {
+  .trip-card-summary {
+    padding-inline: var(--px-9);
+    gap: var(--px-5) var(--px-6);
+  }
+  .trip-title-button h3 {
+    font-size: var(--font-body);
+  }
+  .card-host-avatar {
+    width: var(--px-29);
+    height: var(--px-29);
+  }
+  .card-dates {
+    padding-left: var(--px-35);
+    font-size: var(--font-micro);
+  }
+}
+.card-publisher-line {
+  display: flex;
+  align-items: center;
+  gap: var(--px-6);
+  min-width: var(--number-0);
+}
+.card-publisher-line .publisher-name {
+  min-width: var(--number-0);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.card-publisher-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--px-3);
+  font-size: var(--font-small);
+  white-space: nowrap;
+}
+@media (--mobile) {
+  .compact-card .trip-cover {
+    aspect-ratio: var(--number-2-12);
+  }
+}
+.trip-card-summary {
+  padding: var(--space-3);
+  gap: var(--space-2);
+}
+.trip-title-button h3 {
+  font-size: var(--font-medium);
+  line-height: var(--number-1-3);
+}
+.trip-card-copy .publisher-name,
+.card-dates {
+  font-size: var(--font-caption);
+  line-height: var(--number-1-4);
+}
+@media (--mobile) {
+  .trip-card-summary {
+    padding: var(--space-3);
+    gap: var(--space-2);
+  }
+}

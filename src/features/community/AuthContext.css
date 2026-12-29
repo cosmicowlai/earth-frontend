@@ -1,0 +1,107 @@
+.auth-dialog {
+  width: min(var(--px-460), calc(var(--percent-100) - var(--px-32)));
+  padding: var(--space-8);
+}
+.auth-dialog h2 {
+  font-size: var(--font-display-sm);
+  margin: var(--rem-1) var(--number-0);
+}
+.auth-dialog > p:not(.eyebrow),
+.auth-dialog form > small {
+  color: var(--muted);
+  font-size: var(--font-control);
+}
+.auth-dialog form > small {
+  display: block;
+  margin: var(--rem-1) var(--number-0);
+}
+@media (--mobile) {
+  .auth-dialog {
+    padding: var(--space-6);
+  }
+  .auth-dialog h2 {
+    font-size: var(--font-heading-sm);
+  }
+}
+
+.auth-dialog .auth-phone-label {
+  margin-bottom: var(--field-label-gap);
+}
+
+.auth-phone-fields {
+  display: grid;
+  grid-template-columns: minmax(6rem, max-content) minmax(0, 1fr);
+  gap: var(--space-2);
+}
+
+.auth-country-code > .uniform-select-control {
+  width: max-content;
+  min-width: 100%;
+  gap: var(--space-1);
+  padding-inline: var(--space-2);
+}
+
+.auth-country-code > .uniform-select-control > span {
+  overflow: visible;
+}
+
+.auth-country-status {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+  color: var(--muted);
+}
+
+.auth-contact-divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--field-gap);
+  color: var(--muted);
+  font-size: var(--font-control);
+}
+
+.auth-contact-divider::before,
+.auth-contact-divider::after {
+  content: '';
+  flex: 1;
+  border-top: 1px solid var(--line);
+}
+
+.auth-form-actions {
+  color: var(--accent-ink);
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: var(--space-2);
+  column-gap: var(--space-6);
+  margin-top: var(--space-2);
+  /* Dots sit in the gap. Clip those before the first action on each row. */
+  clip-path: inset(-4px);
+}
+
+.auth-form-actions > span {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.auth-form-actions > span > [aria-hidden='true'] {
+  position: absolute;
+  inset-inline-end: 100%;
+  width: var(--space-6);
+  text-align: center;
+  pointer-events: none;
+}
+
+.signup-policy-notice {
+  display: block;
+  margin-top: var(--space-3);
+  color: var(--muted);
+  font-size: var(--font-caption);
+  line-height: var(--number-1-5);
+}
+
+.signup-policy-notice a {
+  text-decoration: underline;
+}

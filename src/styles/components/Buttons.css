@@ -1,0 +1,213 @@
+.trip-primary,
+.trip-secondary {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--px-10);
+  min-height: var(--px-46);
+  padding: var(--space-3) var(--px-18);
+  font-size: var(--font-large);
+  font-weight: var(--weight-heading);
+  border-radius: var(--radius-sm);
+}
+.trip-primary {
+  color: var(--on-accent);
+  background: var(--accent);
+  border: var(--px-1) solid var(--accent);
+}
+.trip-primary:hover {
+  background: var(--accent-hover);
+}
+.trip-secondary {
+  background: none;
+  color: inherit;
+  border: var(--px-1) solid currentColor;
+}
+.trip-secondary:hover {
+  background: var(--raised);
+}
+.trip-primary:focus-visible {
+  background: var(--accent-hover);
+  color: var(--on-accent);
+}
+
+:is(
+    .request-summary button,
+    .message-row.mine > .message-bubble button:not(.message-details-toggle),
+    .message-request-plan .request-actions > .trip-secondary,
+    .plan-request-actions > button,
+    .conversation-header > button,
+    .conversation-header .conversation-identity button:not(.publisher-name),
+    .site-header :is(.account-profile, .mobile-back-button),
+    .profile-summary .travel-award-trigger,
+    .profile-verify-button,
+    :is(
+        .composer-dialog,
+        .profile-editor,
+        .profile-photo-dialog,
+        .delete-account-dialog
+      )
+      .trip-secondary
+  ):not(.trip-primary, :disabled):is(:hover, :focus-visible) {
+  background: var(--menu-active-bg);
+  color: var(--header-ink);
+}
+
+.site-header .location-picker > summary:focus-visible {
+  background: var(--menu-active-bg);
+  color: var(--header-ink);
+}
+
+@media (--desktop) {
+  .site-header .location-picker > summary:hover {
+    background: var(--menu-active-bg);
+    color: var(--header-ink);
+  }
+}
+
+.text-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: start;
+  gap: var(--space-2);
+  padding: var(--number-0);
+  background: none;
+  color: var(--accent-ink);
+  border: var(--number-0);
+  font-size: var(--font-body);
+  text-decoration: none;
+}
+.feed-heading .text-button {
+  color: var(--tertiary);
+  font-size: var(--font-body);
+}
+.trip-breadcrumb .text-button {
+  color: var(--text);
+}
+.detail-connect-panel .trip-secondary {
+  background: var(--color-transparent);
+}
+.detail-connect-panel .trip-secondary:hover {
+  background: var(--raised);
+}
+.detail-connect-panel .text-button {
+  color: var(--accent-ink);
+}
+.trip-connect-buttons .text-button {
+  flex: initial;
+}
+.trip-error .text-button {
+  color: inherit;
+  margin-left: var(--px-10);
+}
+.auth-dialog form .trip-primary {
+  width: var(--percent-100);
+  margin-bottom: var(--rem-1-25);
+}
+.conversation-header .text-button {
+  text-align: left;
+  font-size: var(--font-caption);
+}
+.skip-link {
+  position: absolute;
+  left: var(--px-20);
+  top: var(--px-20);
+  transform: translateY(var(--percent-negative-200));
+  z-index: var(--number-40);
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+}
+.skip-link:focus {
+  transform: none;
+}
+.sr-only {
+  position: absolute;
+  width: var(--px-1);
+  height: var(--px-1);
+  padding: var(--number-0);
+  margin: var(--px-negative-1);
+  overflow: hidden;
+  clip-path: inset(var(--percent-50));
+  white-space: nowrap;
+  border: var(--number-0);
+}
+@media (--mobile) {
+  .feed-heading .text-button {
+    font-size: var(--font-control);
+  }
+  .trip-breadcrumb .text-button {
+    font-size: var(--font-caption);
+  }
+  .together-header > .trip-primary {
+    margin-top: var(--px-6);
+  }
+  .journey-search .trip-primary {
+    font-size: var(--font-caption);
+    padding: var(--px-10);
+    min-height: var(--px-40);
+    gap: var(--px-5);
+    white-space: nowrap;
+  }
+  .trip-search-caption .text-button {
+    font-size: var(--font-small);
+    white-space: nowrap;
+  }
+  .trip-form-heading .trip-secondary {
+    font-size: var(--font-caption);
+    padding: var(--space-2) var(--space-3);
+  }
+  .message-composer .trip-primary {
+    font-size: var(--font-control);
+    padding-inline: var(--space-3);
+  }
+}
+@media (--desktop) {
+  .profile-hero .profile-identity-actions .trip-primary {
+    min-height: var(--px-48);
+    padding: var(--px-13) var(--px-22);
+    white-space: nowrap;
+  }
+}
+@media (--desktop) and (--max-width-1050) {
+  .profile-hero .profile-identity-actions .trip-primary {
+    padding-inline: var(--px-14);
+    font-size: var(--font-control);
+  }
+}
+.page-back-navigation .text-button {
+  color: var(--text);
+  line-height: var(--px-20);
+}
+.trip-primary,
+.trip-secondary {
+  font-size: var(--font-body);
+  padding: var(--space-3) var(--space-4);
+}
+.trip-search-caption .text-button {
+  font-size: var(--font-caption);
+  line-height: var(--number-1-5);
+}
+.quickies-categories .trip-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--px-7);
+  white-space: nowrap;
+  border: var(--px-1) solid var(--color-transparent);
+  border-radius: var(--radius-sm);
+  background: var(--color-transparent);
+  padding: var(--px-10) var(--px-13);
+  font-size: var(--font-caption);
+  font-weight: var(--weight-bold);
+  flex-shrink: var(--number-0);
+  color: var(--muted);
+}
+.quickies-section dialog form > .trip-primary {
+  margin-top: var(--px-18);
+}
+@media (--mobile) {
+  .quickies-categories .trip-secondary {
+    padding: var(--px-9) var(--px-11);
+  }
+}

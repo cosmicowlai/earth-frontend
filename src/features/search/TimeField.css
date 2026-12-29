@@ -1,0 +1,63 @@
+.time-field {
+  min-width: var(--number-0);
+}
+
+.time-field > label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--px-6);
+}
+
+.time-field-popover {
+  position: fixed;
+  inset: var(--picker-top, auto) auto auto var(--picker-left, auto);
+  width: var(--picker-width, auto);
+  margin: var(--number-0);
+  padding: var(--space-3);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--popover-bg);
+  color: var(--popover-text);
+  --text: var(--popover-text);
+  --muted: var(--popover-muted);
+  --line: var(--popover-line);
+  box-shadow: var(--shadow-popover);
+  overflow: visible;
+}
+
+.time-picker-heading {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--px-10);
+  font-size: var(--font-control);
+}
+
+.time-picker-inputs {
+  display: grid;
+  grid-template-columns: repeat(
+    var(--number-2),
+    minmax(var(--number-0), var(--fr-1))
+  );
+  gap: var(--space-2);
+}
+
+.time-picker-inputs label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--px-3);
+  font-size: var(--font-small);
+}
+
+.time-field-popover .time-picker-inputs input {
+  min-height: var(--px-36);
+  height: var(--px-36);
+  padding: var(--px-6) var(--space-2);
+  font-size: var(--font-body);
+}
+
+.time-picker-period {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--px-10);
+}

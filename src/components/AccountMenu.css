@@ -1,0 +1,81 @@
+.account-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--px-10);
+}
+.account-profile {
+  border: var(--number-0);
+  padding: var(--number-0);
+}
+.account-menu {
+  position: relative;
+}
+.account-menu > summary {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  cursor: pointer;
+}
+.account-menu > summary::-webkit-details-marker {
+  display: none;
+}
+.account-menu-panel {
+  position: absolute;
+  right: var(--number-0);
+  top: calc(var(--percent-100) + var(--px-16));
+  z-index: var(--number-30);
+  background: var(--surface);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-md);
+  padding: var(--px-18);
+  width: var(--px-250);
+  box-shadow: var(--number-0) var(--px-12) var(--px-32) var(--shadow-ink);
+}
+.account-menu-panel > button {
+  display: grid;
+  grid-template-columns: var(--px-32) minmax(var(--number-0), var(--fr-1));
+  align-items: center;
+  gap: var(--px-10);
+  width: var(--percent-100);
+  border: var(--number-0);
+  background: none;
+  border-radius: var(--radius-sm);
+  padding: var(--px-10);
+  text-align: left;
+  font-size: var(--font-body);
+}
+.account-menu-panel > button > :is(.icon, .account-menu-avatar) {
+  justify-self: center;
+}
+.account-menu-avatar {
+  width: var(--px-32);
+  height: var(--px-32);
+}
+.account-menu-panel > button:hover {
+  background: var(--raised);
+}
+@media (--mobile) {
+  .account-profile {
+    display: none;
+  }
+  .account-menu-panel {
+    top: calc(var(--percent-100) + var(--px-10));
+  }
+}
+:is(
+    .result-filters,
+    .filter-popover-content,
+    .trip-form,
+    .profile-editor,
+    .profile-review-form,
+    .auth-dialog,
+    .account-menu
+  )
+  select:not([multiple]) {
+  appearance: none;
+  background-image: var(--select-indicator);
+  background-repeat: no-repeat;
+  background-position: right var(--px-12) center;
+  background-size: var(--px-14);
+  padding-right: var(--px-36);
+}

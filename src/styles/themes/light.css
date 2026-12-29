@@ -1,0 +1,27 @@
+:root {
+  color-scheme: var(--scheme-light);
+  --page: var(--color-white);
+  --surface: var(--color-surface-light);
+  --raised: var(--color-raised-light);
+  --text: var(--color-text-light);
+  --muted: var(--color-muted-light);
+  --line: var(--color-line-light);
+  --accent: var(--color-primary, var(--color-brand-primary));
+  --accent-hover: var(--custom-accent-hover, var(--color-accent-hover));
+  --accent-soft: var(--custom-accent-soft, var(--color-accent-soft-light));
+  --accent-ink: var(--color-accent-ink-light);
+  --panel: var(--color-panel-light);
+  --panel-text: var(--color-panel-text-light);
+  --panel-muted: var(--color-panel-muted-light);
+  --panel-line: var(--color-panel-line-light);
+  --success-bg: var(--color-success-bg-light);
+  --success-text: var(--color-success-text-light);
+  --error-bg: var(--color-error-bg-light);
+  --error-text: var(--color-error-text-light);
+  --header-bg: var(--color-secondary, var(--color-header-bg-light));
+  --shadow-popover: var(--number-0) var(--px-8) var(--px-32)
+    var(--effect-rgb-25-20-15-12);
+  --shadow-dialog: var(--number-0) var(--px-24) var(--px-80)
+    var(--effect-rgb-25-20-15-22);
+  --header-ink: var(--custom-on-secondary, var(--color-charcoal));
+}

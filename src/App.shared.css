@@ -1,0 +1,94 @@
+.app-shell.is-messages-page {
+  display: flex;
+  flex-direction: column;
+  height: var(--dvh-100);
+}
+
+.is-messages-page > :is(.site-header-frame, .site-footer) {
+  flex-shrink: 0;
+}
+
+.is-messages-page > main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  padding-bottom: var(--inbox-bottom-gap);
+}
+
+@media (--mobile) {
+  .mobile-back-slot:empty,
+  .site-header:has(.mobile-back-button) > .wordmark {
+    display: none;
+  }
+
+  .site-header-frame > .site-header:has(.mobile-back-button) {
+    width: 100%;
+    padding-inline-end: max(var(--page-gutter), var(--px-16));
+  }
+
+  .mobile-back-slot {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    height: var(--px-44);
+    padding-inline-start: var(--px-44);
+  }
+
+  .mobile-page-title {
+    min-width: 0;
+    margin: 0;
+    overflow: hidden;
+    color: inherit;
+    font-size: var(--font-heading-sm);
+    line-height: var(--number-1-2);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .settings-page {
+    margin-top: var(--space-4);
+  }
+
+  .settings-page > header,
+  .quickies-list-heading {
+    display: none;
+  }
+
+  .app-shell > main :is(.profile-page, .trip-detail, .plans-section),
+  .messages-section:not(:has(.conversation-header)) {
+    padding-top: var(--space-4);
+  }
+
+  .plans-section .together-header h2 {
+    margin-top: 0;
+  }
+
+  .mobile-back-slot > .mobile-back-button {
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: calc((var(--mobile-header-height) - var(--px-44)) / 2);
+  }
+
+  .app-shell.is-messages-page {
+    height: calc(var(--dvh-100) - var(--mobile-bottom-space));
+  }
+
+  body:has(.is-messages-page .inbox-layout.has-conversation) {
+    --mobile-bottom-space: env(safe-area-inset-bottom, 0px);
+  }
+
+  .is-messages-page:has(.inbox-layout.has-conversation) + .mobile-bottom-nav {
+    display: none;
+  }
+
+  .is-messages-page > main {
+    padding-bottom: 0;
+  }
+
+  .is-messages-page:has(.conversation-header) > .site-header-frame,
+  .is-messages-page .site-footer {
+    display: none;
+  }
+}

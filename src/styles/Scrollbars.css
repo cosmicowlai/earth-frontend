@@ -1,0 +1,17 @@
+@media (--desktop) {
+  :root {
+    scrollbar-gutter: stable;
+  }
+}
+
+@media (--mobile) {
+  :root,
+  :root * {
+    scrollbar-width: none;
+  }
+
+  :root::-webkit-scrollbar,
+  :root *::-webkit-scrollbar {
+    display: none;
+  }
+}

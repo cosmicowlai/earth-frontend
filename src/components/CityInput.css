@@ -1,0 +1,15 @@
+.uniform-city-input {
+  display: block;
+  min-width: var(--number-0);
+  width: var(--percent-100);
+}
+
+.uniform-city-input > input {
+  width: var(--percent-100);
+}
+
+.city-input-empty {
+  margin: var(--number-0);
+  padding: var(--px-10) var(--space-3);
+  color: var(--muted);
+}

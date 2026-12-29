@@ -1,0 +1,57 @@
+.account-menu .account-menu-panel,
+.location-picker .location-picker-content,
+.home-location-slot .city-picker-menu,
+.split-date-popover.date-range-picker,
+.result-filter-popover .filter-popover-content {
+  background: var(--page);
+  color: var(--text);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-popover);
+  padding: var(--space-4);
+}
+:is(
+    .trip-form,
+    .auth-dialog,
+    .connect-form,
+    .profile-editor,
+    .profile-contact-form,
+    .profile-review-form,
+    .nearby-controls,
+    .date-range-inputs,
+    .filter-popover-content,
+    .filter-field-row,
+    .filter-rating-field,
+    .trip-search-options
+  )
+  :is(
+    input:not([type='file'], [type='checkbox'], [type='radio'], [type='range']),
+    textarea,
+    select
+  ) {
+  min-height: var(--control-height);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-sm);
+  background-color: var(--field-bg);
+  color: var(--text);
+  padding: var(--px-10) var(--control-padding);
+  font-size: var(--font-body);
+  line-height: var(--number-1-5);
+}
+
+.uniform-select-menu,
+.account-menu .account-menu-panel,
+.location-picker .location-picker-content,
+.home-location-slot .city-picker-menu,
+.split-date-popover.date-range-picker,
+.result-filter-popover .filter-popover-content {
+  background: var(--popover-bg);
+  color: var(--popover-text);
+  --text: var(--popover-text);
+  --muted: var(--popover-muted);
+  --line: var(--popover-line);
+  --field-bg: var(--popover-bg);
+  --dropdown-hover: var(--header-bg);
+  --dropdown-hover-text: var(--header-ink, var(--popover-text));
+  border-radius: var(--radius-lg);
+}
