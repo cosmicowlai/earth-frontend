@@ -1,0 +1,33 @@
+.app-shell .travel-together {
+  padding-block-start: 0;
+}
+
+.more-filters-content {
+  padding: var(--panel-padding);
+  border-radius: var(--radius-lg);
+  box-shadow: none;
+}
+@media (--desktop) {
+  .app-shell:is(
+      .is-discover-page,
+      .is-quickies-page,
+      .is-plans-page,
+      .is-messages-page
+    )
+    > main,
+  .app-shell > main:has(> .travel-together) {
+    /* Increase both page gutters and centered max-width margins by 50%. */
+    width: min(
+      calc(
+        var(--percent-100) - var(--number-2) * var(--discovery-page-gutter) *
+          var(--discovery-margin-scale)
+      ),
+      calc(
+        var(--percent-100) -
+          (var(--percent-100) - var(--discovery-content-width)) *
+          var(--discovery-margin-scale)
+      )
+    );
+    max-width: var(--discovery-content-width);
+  }
+}

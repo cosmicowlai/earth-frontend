@@ -1,0 +1,69 @@
+.travel-award {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  transition:
+    transform 180ms ease,
+    filter 180ms ease;
+}
+
+.travel-award-trigger {
+  flex: none;
+  width: 92px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.travel-award-trigger:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  color: var(--text);
+}
+
+.travel-badge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 108px), 1fr));
+  gap: var(--space-5);
+  overflow: auto;
+  overscroll-behavior: contain;
+  margin: 0;
+  padding: var(--space-6);
+  list-style: none;
+}
+
+.travel-badge-grid > li {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  text-align: center;
+}
+
+.travel-badge-grid .travel-award {
+  width: min(100%, 128px);
+}
+
+@media (hover: hover) {
+  .travel-award-trigger:hover .travel-award,
+  .travel-badge-grid > li:hover .travel-award {
+    transform: translateY(-4px) scale(1.09);
+    filter: drop-shadow(0 7px 6px rgb(0 0 0 / 28%));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .travel-award {
+    transition: none;
+  }
+
+  .travel-award-trigger:hover .travel-award,
+  .travel-badge-grid > li:hover .travel-award {
+    transform: none;
+  }
+}

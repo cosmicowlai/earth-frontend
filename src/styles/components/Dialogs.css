@@ -1,0 +1,39 @@
+.auth-dialog,
+.composer-dialog {
+  background: var(--page);
+  color: var(--text);
+  border: var(--number-0);
+  border-radius: var(--radius-lg);
+  max-height: var(--dvh-92);
+  overflow: auto;
+}
+.dialog-close {
+  float: right;
+  font-size: var(--font-title-sm);
+  border: var(--number-0);
+  background: none;
+  padding: var(--number-0) var(--rem-0-25);
+}
+.auth-dialog::backdrop,
+.composer-dialog::backdrop {
+  background: var(--backdrop);
+  backdrop-filter: blur(var(--px-6));
+}
+.composer-dialog {
+  width: min(var(--px-1000), calc(var(--percent-100) - var(--px-32)));
+  padding: var(--number-0);
+}
+@media (--mobile) {
+  .composer-dialog {
+    width: var(--percent-100);
+    max-height: var(--dvh-96);
+    margin: auto var(--number-0) var(--number-0);
+    border-radius: var(--px-20) var(--px-20) var(--number-0) var(--number-0);
+  }
+  .auth-dialog {
+    padding: var(--space-6);
+  }
+  .auth-dialog h2 {
+    font-size: var(--font-heading-sm);
+  }
+}

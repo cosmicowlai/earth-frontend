@@ -1,0 +1,187 @@
+.trip-primary,
+.trip-secondary,
+.quickie-card .trip-secondary,
+.date-picker-actions button {
+  min-height: var(--control-height);
+  padding: var(--px-10) var(--space-4);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-body);
+  font-weight: var(--weight-strong);
+  line-height: var(--number-1-5);
+}
+
+.date-range-picker .calendar-days button:not(:disabled):hover {
+  background: var(--header-bg);
+  color: var(--header-ink);
+}
+
+.date-range-picker
+  .calendar-days
+  button:is(.calendar-selected, .calendar-in-range):not(:disabled):is(
+    :hover,
+    :focus-visible
+  ) {
+  background: var(--menu-active-bg);
+}
+
+.date-range-picker .calendar-days button:disabled {
+  opacity: var(--number-0-35);
+  cursor: not-allowed;
+}
+
+.date-range-picker.is-single-date .date-range-inputs {
+  grid-template-columns: minmax(var(--number-0), var(--fr-1));
+}
+
+.date-field-popover > .date-range-picker {
+  position: static;
+  inset: auto;
+  transform: none;
+  width: var(--percent-100);
+  max-width: none;
+  max-height: none;
+  overflow: visible;
+  border: var(--number-0);
+  box-shadow: none;
+  margin: var(--number-0);
+}
+.split-date-popover.date-range-picker {
+  padding: var(--space-3);
+  max-height: none;
+  overflow: visible;
+}
+
+.date-range-picker .date-picker-intro {
+  gap: var(--space-2);
+  margin-bottom: var(--px-10);
+}
+
+.date-range-picker .date-picker-icon {
+  width: var(--px-30);
+  height: var(--px-30);
+}
+
+.date-range-picker .date-picker-intro strong {
+  font-size: var(--font-control);
+}
+
+.date-range-picker .date-picker-intro small {
+  font-size: var(--font-small);
+  margin-top: var(--px-2);
+}
+
+.date-range-picker .date-range-inputs {
+  gap: var(--space-2);
+}
+
+.date-range-picker .date-range-inputs label {
+  gap: var(--px-3);
+  margin: var(--number-0);
+  font-size: var(--font-small);
+}
+
+.date-range-picker .date-range-inputs input {
+  min-height: var(--px-30);
+  height: var(--px-30);
+  padding: var(--space-1) var(--px-6);
+  font-size: var(--font-caption);
+  line-height: var(--px-20);
+}
+
+.date-range-picker .calendar-month-nav {
+  margin: var(--px-10) var(--number-0) var(--px-6);
+}
+
+.date-range-picker .calendar-weekdays,
+.date-range-picker .calendar-days {
+  gap: var(--px-2);
+}
+
+.date-range-picker .calendar-weekdays span {
+  padding-bottom: var(--px-2);
+}
+
+.date-range-picker .calendar-days button {
+  height: var(--px-28);
+  min-height: var(--number-0);
+}
+
+.date-range-picker .date-picker-actions,
+.time-field-popover .date-picker-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--px-10);
+  padding-top: var(--space-2);
+  border-top: var(--px-1) solid var(--line);
+}
+
+.date-range-picker .date-picker-actions button,
+.time-field-popover .date-picker-actions button {
+  min-height: var(--px-30);
+  padding: var(--px-5) var(--px-10);
+  line-height: var(--px-20);
+  font-size: var(--font-caption);
+}
+
+.time-picker-heading .date-picker-icon {
+  width: var(--px-30);
+  height: var(--px-30);
+  background: var(--header-bg);
+  color: var(--header-ink);
+}
+
+.time-field-popover .date-picker-actions > button {
+  border: var(--number-0);
+  border-radius: var(--radius-sm);
+  background: var(--color-transparent);
+  color: var(--text);
+}
+
+.time-field-popover .date-picker-actions > .date-picker-done {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+@media (--max-height-600) {
+  .date-range-picker .date-picker-intro,
+  .date-range-picker .date-range-inputs {
+    display: none;
+  }
+
+  .date-range-picker .calendar-month-nav {
+    margin-top: var(--number-0);
+  }
+
+  .date-range-picker .calendar-days button {
+    height: var(--px-24);
+  }
+}
+
+@media (--mobile) {
+  :is(
+    .split-dates > .date-range-picker,
+    .date-field-popover:popover-open,
+    .time-field-popover:popover-open
+  ) {
+    --picker-available-inline: calc(100vw - 2 * var(--popover-viewport-inset));
+
+    position: fixed;
+    inset: 0;
+    width: min(var(--date-popover-width), var(--picker-available-inline));
+    height: fit-content;
+    max-height: calc(100dvh - 2 * var(--popover-viewport-inset));
+    margin: auto;
+    overflow: auto;
+    overscroll-behavior: contain;
+    transform: none;
+  }
+
+  .time-field-popover:popover-open {
+    width: min(
+      var(--time-popover-width),
+      calc(100vw - 2 * var(--popover-viewport-inset))
+    );
+  }
+}

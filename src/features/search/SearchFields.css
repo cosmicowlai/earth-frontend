@@ -1,0 +1,67 @@
+.journey-search {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.journey-search > .icon,
+.journey-search > svg {
+  width: var(--px-22);
+  height: var(--px-22);
+}
+.journey-search label {
+  display: flex;
+  flex-direction: column;
+  flex: var(--number-1);
+  gap: var(--px-5);
+  min-width: var(--number-0);
+}
+.journey-search label > span {
+  font-size: var(--font-micro);
+  color: var(--muted);
+}
+.journey-search input {
+  width: var(--percent-100);
+  min-width: var(--number-0);
+  border: var(--number-0);
+  background: none;
+  padding: var(--px-3) var(--number-0);
+  font-size: var(--font-large);
+}
+.search-refinements summary {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--px-14);
+  cursor: pointer;
+  list-style: none;
+  font-size: var(--font-caption);
+  color: var(--muted);
+}
+.search-refinements summary::-webkit-details-marker {
+  display: none;
+}
+.search-refinements summary strong {
+  color: var(--accent-ink);
+  font-weight: var(--weight-medium);
+}
+@media (--mobile) {
+  .journey-search {
+    gap: var(--px-10);
+  }
+  .journey-search input {
+    font-size: var(--font-body);
+  }
+  .journey-search label > span {
+    font-size: var(--font-micro);
+  }
+}
+
+.journey-search > svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--search-icon-stroke-width);
+}
+
+.journey-search > svg path {
+  stroke-linecap: round;
+}

@@ -1,0 +1,70 @@
+.split-city-suggestions,
+dialog,
+dialog *,
+.inbox-threads,
+.message-history,
+.inbox-plan-content {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--color-transparent);
+}
+
+.split-city-suggestions::-webkit-scrollbar,
+dialog::-webkit-scrollbar,
+dialog ::-webkit-scrollbar,
+.inbox-threads::-webkit-scrollbar,
+.message-history::-webkit-scrollbar,
+.inbox-plan-content::-webkit-scrollbar {
+  width: var(--scrollbar-size);
+  height: var(--scrollbar-size);
+}
+
+.split-city-suggestions::-webkit-scrollbar-thumb,
+dialog::-webkit-scrollbar-thumb,
+dialog ::-webkit-scrollbar-thumb,
+.inbox-threads::-webkit-scrollbar-thumb,
+.message-history::-webkit-scrollbar-thumb,
+.inbox-plan-content::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: var(--radius-sm);
+}
+
+.split-city-suggestions::-webkit-scrollbar-track,
+.split-city-suggestions::-webkit-scrollbar-corner,
+dialog::-webkit-scrollbar-track,
+dialog ::-webkit-scrollbar-track,
+dialog::-webkit-scrollbar-corner,
+dialog ::-webkit-scrollbar-corner,
+.inbox-threads::-webkit-scrollbar-track,
+.inbox-threads::-webkit-scrollbar-corner,
+.message-history::-webkit-scrollbar-track,
+.message-history::-webkit-scrollbar-corner,
+.inbox-plan-content::-webkit-scrollbar-track,
+.inbox-plan-content::-webkit-scrollbar-corner {
+  background: var(--color-transparent);
+}
+.selection-tags > button[aria-pressed],
+.profile-interest-tags > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--px-40);
+  padding: var(--space-2) var(--space-3);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--px-999);
+  background: var(--page);
+  color: var(--text);
+  font-size: var(--font-control);
+  font-weight: var(--weight-medium);
+  line-height: var(--number-1-5);
+  transition:
+    background-color var(--ms-150) ease,
+    color var(--ms-150) ease,
+    border-color var(--ms-150) ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .selection-tags > button[aria-pressed] {
+    transition: none;
+  }
+}

@@ -1,0 +1,9 @@
+.optional-search-fields > .optional-search-dates {
+  grid-column: span var(--number-2);
+}
+
+@media (--mobile) {
+  .optional-search-fields > .optional-search-dates {
+    grid-column: var(--number-1) / var(--number-negative-1);
+  }
+}

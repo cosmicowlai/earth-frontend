@@ -1,0 +1,59 @@
+dialog :is(form, fieldset, label, .trip-form-grid, .trip-section-content) {
+  min-inline-size: var(--number-0);
+}
+
+.trip-form legend,
+.trip-section-toggle {
+  max-inline-size: var(--percent-100);
+  overflow-wrap: anywhere;
+}
+
+.trip-section-toggle {
+  flex-wrap: wrap;
+}
+
+.trip-form > .trip-optional-section {
+  padding: var(--number-0) var(--panel-padding);
+}
+
+.trip-section-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  border: var(--number-0);
+  padding: var(--space-1) var(--number-0);
+  background: var(--color-transparent);
+  color: var(--text);
+  font-size: inherit;
+  font-weight: inherit;
+  text-align: left;
+}
+
+.trip-section-toggle > span {
+  color: var(--muted);
+  font-size: var(--font-caption);
+  font-weight: var(--weight-regular);
+}
+
+.trip-section-content {
+  display: grid;
+  grid-template-rows: var(--fr-0);
+  opacity: var(--number-0);
+  transition:
+    grid-template-rows var(--duration-section) ease,
+    opacity var(--duration-section) ease;
+}
+
+.trip-optional-section.is-open > .trip-section-content {
+  grid-template-rows: var(--fr-1);
+  opacity: var(--number-1);
+}
+
+.trip-section-content > div {
+  min-height: var(--number-0);
+  overflow: hidden;
+}
+
+.trip-section-fields {
+  padding-block: var(--space-3) var(--panel-padding);
+}

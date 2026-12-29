@@ -1,0 +1,80 @@
+.detail-connect-panel .trip-connect-buttons {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-3);
+}
+.detail-connect-panel .trip-connect-buttons button {
+  min-height: var(--px-50);
+  padding: var(--px-10) var(--space-3);
+  font-size: var(--font-large);
+}
+.trip-request-notice {
+  font-size: var(--font-small);
+}
+
+.trip-request-notice.accepted {
+  color: var(--request-accepted-text);
+}
+
+.trip-request-notice.declined {
+  color: var(--request-declined-text);
+}
+
+.trip-request-notice.pending {
+  color: var(--request-pending-text);
+}
+
+.detail-connect-panel .connect-form {
+  --form-field-background: var(--detail-field-bg);
+}
+
+.detail-connect-panel .connect-form :is(input, textarea) {
+  --line: var(--panel-line);
+  --text: var(--secondary-alt-ink);
+  color-scheme: var(--scheme-light);
+}
+
+.detail-connect-panel .connect-form :is(input, textarea)::placeholder {
+  color: var(--panel-muted);
+}
+.trip-connect-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--px-10);
+  align-items: center;
+}
+.trip-connect-buttons button {
+  flex: var(--number-1);
+}
+.connect-form h4 {
+  font-size: var(--font-medium);
+  line-height: var(--number-1-3);
+}
+.trip-notice,
+.trip-joined {
+  background: var(--raised);
+  border-radius: var(--radius-sm);
+  padding: var(--px-14);
+  font-size: var(--font-body);
+}
+.community-note {
+  color: var(--muted);
+  font-size: var(--font-caption);
+}
+.request-summary .trip-connect-buttons {
+  margin-top: var(--rem-0-5);
+}
+
+.trip-form input:not([type='file']),
+.trip-form select,
+.trip-form textarea,
+.profile-editor input,
+.profile-editor select,
+.profile-editor textarea,
+.profile-review-form select,
+.profile-review-form textarea,
+.connect-form input,
+.connect-form textarea {
+  font-size: var(--font-body);
+  line-height: var(--number-1-5);
+}

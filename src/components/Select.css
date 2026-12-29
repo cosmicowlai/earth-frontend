@@ -1,0 +1,8 @@
+.filter-group label > .uniform-select {
+  margin: var(--px-6) var(--number-0) var(--number-0);
+  font-size: var(--font-body);
+}
+.settings-row .uniform-select-control {
+  min-height: var(--px-34);
+  padding: var(--px-6) var(--px-10);
+}

@@ -1,0 +1,39 @@
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+textarea::placeholder,
+input::placeholder {
+  color: var(--muted);
+  opacity: var(--number-1);
+}
+
+input:is([type='checkbox'], [type='radio'], [type='range']) {
+  accent-color: var(--accent);
+}
+
+input[type='range'] {
+  min-height: var(--control-height);
+  cursor: pointer;
+}
+
+:is(button, a, summary, input, select, textarea, [tabindex]):focus-visible {
+  outline: none;
+}
+
+input:not(
+    [type='checkbox'],
+    [type='radio'],
+    [type='range'],
+    [type='file'],
+    [type='button'],
+    [type='submit'],
+    [type='reset'],
+    [type='color'],
+    [type='hidden']
+  ):focus,
+:root textarea:focus {
+  outline: var(--px-1) solid var(--focus-ring);
+  outline-offset: var(--px-negative-1);
+  box-shadow: none;
+}

@@ -1,0 +1,125 @@
+.trip-card-summary {
+  padding: var(--space-4);
+  gap: var(--space-3) var(--space-2);
+}
+
+.event-cover-art {
+  display: block;
+  width: var(--percent-100);
+  height: var(--percent-100);
+  background: var(--surface);
+}
+
+.event-cover-art img {
+  width: var(--percent-100);
+  height: var(--percent-100);
+  object-fit: cover;
+}
+@media (--desktop) {
+  .discovery-groups .trip-cover {
+    aspect-ratio: var(--number-1);
+    border-radius: var(--radius-md);
+  }
+
+  .discovery-groups .trip-card {
+    border: var(--number-0);
+    background: var(--color-transparent);
+  }
+}
+.discovery-groups .trip-card-summary {
+  display: grid;
+  grid-template-columns: var(--px-22) minmax(var(--number-0), var(--fr-1));
+  grid-template-rows: repeat(var(--number-3), var(--card-info-line-height));
+  align-items: center;
+  gap: var(--card-info-gap) var(--space-2);
+  padding: var(--space-3);
+}
+
+.discovery-groups .trip-card-copy {
+  display: contents;
+}
+
+.discovery-groups .trip-title-button {
+  grid-column: var(--number-1) / var(--number-negative-1);
+  grid-row: var(--number-1);
+  min-width: var(--number-0);
+}
+
+.discovery-groups .trip-title-button h3 {
+  display: block;
+  font-size: var(--font-medium);
+  font-weight: var(--weight-medium);
+  line-height: var(--card-info-line-height);
+  min-height: var(--number-0);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-wrap: nowrap;
+}
+
+.discovery-groups .card-host-avatar {
+  grid-column: var(--number-1);
+  grid-row: var(--number-2);
+  width: var(--px-22);
+  height: var(--px-22);
+  font-size: var(--font-caption);
+}
+
+.discovery-groups .card-publisher-line {
+  grid-column: var(--number-2);
+  grid-row: var(--number-2);
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: var(--space-1);
+  height: var(--card-info-line-height);
+  min-width: var(--number-0);
+  overflow: hidden;
+  font-size: var(--font-caption);
+  line-height: var(--card-info-line-height);
+}
+
+.discovery-groups .card-publisher-line .publisher-name {
+  margin: var(--number-0);
+  min-width: var(--number-0);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.discovery-groups .card-publisher-note {
+  flex-shrink: var(--number-0);
+  white-space: nowrap;
+}
+
+.discovery-groups .card-dates {
+  grid-column: var(--number-1) / var(--number-negative-1);
+  grid-row: var(--number-3);
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  min-width: var(--number-0);
+  min-height: var(--number-0);
+  padding: var(--number-0);
+  font-size: var(--font-caption);
+  line-height: var(--card-info-line-height);
+}
+
+.discovery-groups .card-dates .card-date-text {
+  display: block;
+  min-width: var(--number-0);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.discovery-groups .card-dates .card-date-availability {
+  display: block;
+  flex-shrink: var(--number-0);
+  white-space: nowrap;
+  overflow: visible;
+}
+
+.trip-card .trip-location-badge {
+  font-weight: var(--weight-medium);
+}

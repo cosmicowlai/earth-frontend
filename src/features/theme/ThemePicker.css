@@ -1,0 +1,51 @@
+.theme-picker {
+  display: flex;
+  gap: var(--px-10);
+  padding: var(--px-10);
+  align-items: center;
+  margin-bottom: var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--raised);
+}
+.theme-picker svg {
+  width: var(--px-20);
+  height: var(--px-20);
+}
+.theme-picker select {
+  flex: var(--number-1);
+  padding: var(--number-0);
+  min-width: var(--number-0);
+  color: var(--text);
+  background: none;
+  border: var(--number-0);
+  font-size: var(--font-body);
+}
+.theme-picker option {
+  background: var(--surface);
+  color: var(--text);
+}
+.settings-row .theme-picker {
+  margin: var(--number-0);
+  padding: var(--number-0);
+  background: var(--color-transparent);
+}
+.settings-row > .uniform-select,
+.settings-row .theme-picker {
+  width: var(--px-180);
+  max-width: var(--percent-48);
+  flex-shrink: var(--number-0);
+}
+
+.theme-picker > svg circle {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--theme-icon-stroke-width);
+}
+
+.theme-picker > svg path {
+  fill: currentColor;
+}
+
+.theme-picker > svg {
+  fill: none;
+}

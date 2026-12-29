@@ -1,0 +1,202 @@
+.icon {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--icon-stroke-width);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  display: inline-block;
+  width: var(--px-21);
+  height: var(--px-21);
+  flex-shrink: var(--number-0);
+  vertical-align: middle;
+}
+.text-button .icon {
+  width: var(--px-18);
+  height: var(--px-18);
+}
+.discovery-search .icon {
+  width: var(--px-22);
+  height: var(--px-22);
+}
+.location-picker > summary > .icon:first-child {
+  width: var(--px-26);
+  height: var(--px-26);
+}
+.location-picker > summary > .icon:last-child {
+  margin-left: auto;
+  width: var(--px-18);
+  height: var(--px-18);
+}
+.feed-heading .icon {
+  width: var(--px-18);
+  height: var(--px-18);
+}
+.trip-cover-placeholder .icon {
+  width: var(--px-32);
+  height: var(--px-32);
+}
+.trip-location-badge .icon {
+  width: var(--px-16);
+  height: var(--px-16);
+}
+.card-dates .icon {
+  width: var(--px-16);
+  height: var(--px-16);
+}
+.detail-tags .icon {
+  width: var(--px-17);
+  height: var(--px-17);
+}
+.host-identity small .icon {
+  width: var(--px-13);
+  height: var(--px-13);
+}
+.detail-group > .icon {
+  width: var(--px-32);
+  height: var(--px-32);
+  margin-top: var(--px-2);
+}
+.price-caption .icon {
+  width: var(--px-18);
+  height: var(--px-18);
+}
+.cost-row > .icon {
+  width: var(--px-22);
+  height: var(--px-22);
+}
+.approval-note .icon {
+  width: var(--px-20);
+  height: var(--px-20);
+  margin-top: var(--px-3);
+}
+.label-with-icon .icon {
+  width: var(--px-18);
+  height: var(--px-18);
+}
+@media (--mobile) {
+  .mobile-bottom-nav button .icon {
+    width: var(--px-26);
+    height: var(--px-26);
+    stroke-width: var(--number-1-7);
+  }
+  .mobile-bottom-nav button[aria-current='page'] .icon {
+    stroke-width: var(--number-2-3);
+  }
+  .discovery-search .icon {
+    width: var(--px-21);
+    height: var(--px-21);
+  }
+  .location-picker > summary > .icon:first-child {
+    width: var(--px-26);
+    height: var(--px-26);
+  }
+  .detail-tags .icon {
+    width: var(--px-16);
+    height: var(--px-16);
+  }
+  .detail-group > .icon {
+    width: var(--px-29);
+    height: var(--px-29);
+  }
+}
+.member-profile-link .icon {
+  width: var(--px-16);
+  height: var(--px-16);
+}
+.profile-rating .icon,
+.publisher-rating .icon,
+.publisher-no-rating .icon,
+.card-publisher-rating .icon {
+  width: var(--px-15);
+  height: var(--px-15);
+  color: var(--accent-ink);
+}
+.card-publisher-rating .icon {
+  width: var(--px-12);
+  height: var(--px-12);
+}
+@media (--desktop) {
+  .profile-hero .profile-rating .icon {
+    color: var(--cover-rating);
+  }
+}
+.split-search .icon {
+  width: var(--px-20);
+  height: var(--px-20);
+  flex-shrink: var(--number-0);
+}
+@media (--mobile) {
+  .split-search > :is(label, .split-place) > .icon,
+  .split-dates > summary > .icon {
+    display: none;
+  }
+}
+@media (--desktop) {
+  .desktop-nav .icon {
+    width: var(--px-19);
+    height: var(--px-19);
+    flex-shrink: var(--number-0);
+  }
+}
+@media (--desktop) and (--max-width-1279) {
+  .desktop-nav .icon {
+    width: var(--px-17);
+    height: var(--px-17);
+  }
+}
+.home-location-slot .location-picker > summary > .icon:first-child,
+.home-location-slot .location-picker > summary > .icon:last-child {
+  width: var(--px-16);
+  height: var(--px-16);
+  margin: var(--number-0);
+}
+.home-location-slot .location-use-button .icon {
+  width: var(--px-14);
+  height: var(--px-14);
+}
+:is(.city-picker-heading-icon, .profile-fact-icon, .filter-panel-mark) .icon {
+  width: var(--px-20);
+  height: var(--px-20);
+}
+.city-picker-search .icon {
+  width: var(--px-16);
+  height: var(--px-16);
+  color: var(--muted);
+}
+.city-row-icon .icon {
+  width: var(--px-15);
+  height: var(--px-15);
+}
+
+@media (--mobile) {
+  .mobile-header-location .city-picker > summary > .icon {
+    width: var(--px-14);
+    height: var(--px-14);
+    flex-shrink: var(--number-0);
+  }
+}
+.calendar-month-nav .icon {
+  width: var(--px-16);
+  height: var(--px-16);
+}
+.more-filters > summary > .icon,
+.filter-group h3 > .icon,
+.filter-choice-chips > button > .icon {
+  width: var(--px-17);
+  height: var(--px-17);
+}
+.more-filters > summary > .icon,
+.filter-group h3 > .icon {
+  color: var(--text);
+}
+.quickies-search > .icon,
+.quickies-select > .icon {
+  width: var(--px-18);
+  height: var(--px-18);
+  flex-shrink: var(--number-0);
+  color: var(--muted);
+}
+.quickies-categories .icon {
+  width: var(--px-17);
+  height: var(--px-17);
+}

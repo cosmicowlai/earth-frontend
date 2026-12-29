@@ -1,0 +1,13 @@
+.profile-page,
+.trip-detail {
+  width: var(--percent-100);
+  max-width: none;
+  margin-inline: auto;
+  padding-top: var(--space-6);
+}
+@media (--mobile) {
+  .profile-page,
+  .trip-detail {
+    padding-top: var(--space-2);
+  }
+}

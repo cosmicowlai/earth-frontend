@@ -1,0 +1,39 @@
+dialog:is(.auth-dialog, .photo-dialog, .travelers-dialog, .review-dialog) {
+  padding: var(--panel-padding);
+}
+
+dialog :is(.dialog-close, .travelers-dialog-close, .collection-close),
+.review-dialog > header > button {
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: var(--number-0);
+  width: var(--px-40);
+  height: var(--px-40);
+  padding: var(--number-0);
+  border: var(--number-0);
+  border-radius: var(--percent-50);
+  background: var(--color-transparent);
+  color: var(--text);
+  font-size: var(--font-title-sm);
+  line-height: var(--number-1);
+}
+
+@media (hover: hover) {
+  dialog
+    :is(.dialog-close, .travelers-dialog-close, .collection-close):not(
+      :disabled
+    ):hover,
+  .review-dialog > header > button:not(:disabled):hover {
+    background: var(--header-bg);
+    color: var(--header-ink);
+  }
+}
+
+dialog
+  :is(.dialog-close, .travelers-dialog-close, .collection-close):not(
+    :disabled
+  ):is(:active, :focus-visible),
+.review-dialog > header > button:not(:disabled):is(:active, :focus-visible) {
+  background: var(--header-bg);
+  color: var(--header-ink);
+}

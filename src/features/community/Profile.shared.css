@@ -1,0 +1,9 @@
+.profile-avatar > span {
+  color: inherit;
+}
+
+.profile-presence-avatar {
+  --presence-dot-size: var(--px-18);
+  --presence-dot-inset: 10%;
+  justify-self: start;
+}

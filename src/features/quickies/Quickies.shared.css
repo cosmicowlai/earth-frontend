@@ -1,0 +1,25 @@
+.quickies-search input,
+.quickies-select select {
+  border: var(--number-0);
+  border-radius: var(--number-0);
+  box-shadow: none;
+  background-color: var(--color-transparent);
+}
+
+.quickies-search input {
+  appearance: none;
+}
+
+.quickies-search input:focus,
+.quickies-select select:focus {
+  outline: none;
+  box-shadow: none;
+  background-color: var(--color-transparent);
+}
+.app-shell:has(.quickie-detail) > main {
+  width: min(
+    calc(var(--vw-100) - var(--number-2) * var(--page-gutter)),
+    calc(var(--percent-100) - var(--px-32))
+  );
+  max-width: var(--content-detail);
+}

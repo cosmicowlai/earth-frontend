@@ -1,0 +1,70 @@
+.selection-tags > button[aria-pressed='true'] {
+  background: var(--tag-selected-bg);
+  color: var(--tag-selected-text);
+  border-color: var(--tag-selected-bg);
+}
+
+@media (hover: hover) {
+  .selection-tags > button[aria-pressed='false']:not(:disabled):hover {
+    background: var(--tag-hover-bg);
+    color: var(--text);
+    border-color: var(--line);
+  }
+}
+.selection-tags > button[aria-pressed='true']:hover {
+  background: var(--tag-selected-bg);
+  color: var(--tag-selected-text);
+  border-color: var(--tag-selected-bg);
+}
+
+.selection-tags > button[aria-pressed]:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+.quickies-categories.selection-tags {
+  border: var(--number-0);
+  padding: var(--space-1) var(--number-0);
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+  background: var(--color-transparent);
+}
+
+.plan-switch.selection-tags {
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-block: var(--px-20) 0;
+}
+
+.time-picker-period.selection-tags > button {
+  flex: var(--number-1);
+  min-height: var(--px-30);
+  padding: var(--space-1) var(--space-2);
+  background: var(--color-transparent);
+  color: var(--text);
+  border-color: var(--line);
+}
+
+.time-picker-period.selection-tags > button[aria-pressed='true'],
+.time-picker-period.selection-tags > button:hover {
+  background: var(--header-bg);
+  color: var(--header-ink);
+}
+
+.time-picker-period.selection-tags
+  > button[aria-pressed='true']:not(:disabled):is(:hover, :focus-visible) {
+  background: var(--menu-active-bg);
+}
+.inbox-filters.selection-tags {
+  display: flex;
+  gap: var(--space-1);
+}
+.inbox-filters.selection-tags > button[aria-pressed] {
+  min-height: var(--px-26);
+  padding: var(--px-2) var(--space-2);
+  font-size: var(--font-micro);
+  white-space: nowrap;
+}
+.inbox-filters.selection-tags {
+  align-items: center;
+}

@@ -1,0 +1,45 @@
+dialog.composer-dialog > .trip-form {
+  max-height: calc(var(--dvh-92) - var(--px-2));
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+
+.travel-tag-picker button[aria-pressed='true'] {
+  color: var(--accent-ink);
+}
+
+@media (--mobile) {
+  .profile-collection-dialog :is(header, footer),
+  .trip-form {
+    padding: var(--panel-padding);
+  }
+
+  dialog.publish-dialog > .trip-form {
+    max-height: calc(
+      var(--dvh-100) - var(--publish-dialog-inset) - var(--px-2)
+    );
+  }
+}
+.trip-form > fieldset {
+  margin-block: var(--field-gap);
+  padding: var(--panel-padding);
+  border: var(--px-1) solid var(--line);
+}
+
+.trip-form > fieldset > legend {
+  padding: var(--number-0) var(--space-2);
+  margin-left: calc(var(--number-negative-1) * var(--space-2));
+}
+dialog.rejection-dialog > .trip-form {
+  max-height: calc(
+    min(var(--dvh-92), var(--dvh-100) - var(--space-8)) - var(--px-2)
+  );
+}
+.rejection-dialog .trip-form-heading {
+  align-items: center;
+}
+.rejection-dialog .trip-form-heading h2 {
+  margin: var(--number-0);
+}

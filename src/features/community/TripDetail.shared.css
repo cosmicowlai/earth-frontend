@@ -1,0 +1,14 @@
+.trip-card :is(.trip-location-badge, .trip-availability) {
+  background: var(--card-tag-bg);
+  color: var(--card-tag-text);
+  border: var(--px-1) solid var(--line);
+}
+.detail-tags > span,
+.detail-group .trip-availability {
+  background: var(--page);
+  color: var(--text);
+  border: var(--px-1) solid var(--line);
+}
+.quickie-detail .detail-body {
+  padding-top: var(--space-4);
+}

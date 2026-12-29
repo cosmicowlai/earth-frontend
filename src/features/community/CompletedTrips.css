@@ -1,0 +1,79 @@
+.completed-trip-list > button {
+  display: flex;
+  gap: var(--rem-1);
+  align-items: center;
+  text-align: left;
+  padding: var(--rem-0-75);
+  background: var(--raised);
+  border: var(--number-0);
+  border-radius: var(--radius-sm);
+}
+.completed-trip-list img {
+  width: var(--px-64);
+  height: var(--px-64);
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+}
+.completed-trip-list > button > span:first-child {
+  padding: var(--rem-1);
+}
+.completed-trip-list > button > span:last-child {
+  margin-left: auto;
+}
+.completed-trip-list strong {
+  display: block;
+  font-size: var(--font-body);
+}
+.completed-trip-list small {
+  display: block;
+  font-size: var(--font-small);
+  color: var(--muted);
+  margin-top: var(--rem-0-4);
+}
+@media (--mobile) {
+  .completed-trip-list img {
+    width: var(--px-50);
+    height: var(--px-50);
+  }
+}
+.profile-page .profile-card-window > article,
+.profile-page .completed-trip-list > button {
+  background: var(--color-transparent);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-md);
+  scroll-snap-align: start;
+  min-width: var(--number-0);
+  padding: var(--space-4);
+  transition: background-color var(--s-0-18) ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .profile-page .profile-card-window > article:hover,
+  .profile-page .completed-trip-list > button:hover {
+    background: var(--header-bg);
+  }
+}
+.profile-page .profile-card-window > article:has(:focus-visible),
+.profile-page .completed-trip-list > button:focus-visible {
+  background: var(--header-bg);
+}
+.profile-page .completed-trip-list > button {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: var(--space-3);
+}
+.profile-page .completed-trip-list img {
+  width: var(--percent-100);
+  height: var(--px-110);
+}
+.profile-page .completed-trip-list > button > span:last-child {
+  margin-left: var(--number-0);
+}
+.profile-page .completed-trip-list > button > span:first-child {
+  padding: var(--number-0);
+}
+
+.profile-page .profile-card-window > article.is-touch-pressed,
+.profile-page .completed-trip-list > button.is-touch-pressed {
+  background: var(--header-bg);
+}

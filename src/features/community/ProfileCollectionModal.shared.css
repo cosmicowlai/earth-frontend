@@ -1,0 +1,29 @@
+dialog:is(
+  .auth-dialog,
+  .composer-dialog,
+  .photo-dialog,
+  .travelers-dialog,
+  .review-dialog,
+  .profile-collection-dialog
+) {
+  background: var(--page);
+  color: var(--text);
+  border: var(--px-1) solid var(--line);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-dialog);
+  overscroll-behavior: contain;
+  overflow-x: hidden;
+  max-inline-size: calc(var(--vw-100) - var(--space-8));
+}
+
+dialog:is(
+    .auth-dialog,
+    .composer-dialog,
+    .photo-dialog,
+    .travelers-dialog,
+    .review-dialog,
+    .profile-collection-dialog
+  )::backdrop {
+  background: var(--backdrop);
+  backdrop-filter: blur(var(--px-6));
+}

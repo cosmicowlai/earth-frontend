@@ -1,0 +1,53 @@
+.city-picker-search:focus-within {
+  outline: var(--px-1) solid var(--focus-ring);
+  outline-offset: var(--px-negative-1);
+  border-radius: var(--radius-sm);
+}
+
+.theme-picker .uniform-select-control:focus-visible,
+.city-picker-search input:focus {
+  outline: none;
+  border: var(--number-0);
+  box-shadow: none;
+  background: var(--color-transparent);
+}
+
+.uniform-select-menu
+  [role='option']:not([aria-disabled='true']):is(:hover, [data-active='true']),
+.account-menu-panel > button:is(:hover, :focus-visible),
+.city-picker-list > button:is(:hover, :focus-visible) {
+  background: var(--dropdown-hover);
+  color: var(--dropdown-hover-text);
+}
+
+.location-picker-content
+  .city-detect-button:not(:disabled):is(:hover, :focus-visible) {
+  background: var(--menu-active-bg);
+  color: var(--header-ink);
+}
+
+.city-picker-list
+  > button:is(:hover, :focus-visible)
+  :is(small, .city-row-icon) {
+  color: inherit;
+}
+
+.city-picker-list > button[aria-pressed='true'] {
+  background: var(--dropdown-hover);
+  color: var(--dropdown-hover-text);
+}
+
+.city-picker-list > button[aria-pressed='true'] :is(small, .city-row-icon) {
+  color: inherit;
+}
+.date-range-picker .date-picker-icon,
+.date-range-picker
+  .calendar-days
+  button:is(.calendar-selected, .calendar-in-range),
+.city-picker-heading-icon,
+.profile-fact-icon,
+.filter-panel-mark,
+.location-picker-content .city-detect-button {
+  background: var(--header-bg);
+  color: var(--header-ink);
+}
